@@ -1,0 +1,22 @@
+# 忽略大型模型權重
+*.gguf
+
+# 忽略 Python 快取與環境
+__pycache__/
+*.pyc
+.env
+
+# 忽略資料庫
+*.sqlite3
+
+# 忽略特定檔案
+demo_note.txt
+
+# 忽略整個 .files
+.files/
+
+# 忽略 .chainlit 內所有檔案
+.chainlit/*
+
+# 但保留 .chainlit/config.toml
+!.chainlit/config.toml

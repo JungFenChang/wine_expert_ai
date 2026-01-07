@@ -1,0 +1,20 @@
+{
+    "0": {"name": "平衡經典型紅酒（Balanced Classic Style）",
+          "wine_style": "日常款、風味不極端、大眾接受度最高",
+          "cluster_style":"屬於中庸的一群"
+  },
+    "1": {"name": "高酒精圓潤型（Smooth & Powerful Style）",
+          "wine_style": "酒體厚、果香熟、商業市場主流風格之一",
+          "cluster_style":"喜愛典型的「成熟果味+圓潤口感+保存性好」的族群"
+  },
+    "2": {"name": "高酸礦物型（High-Acid Mineral Style）",
+          "wine_style": "適合搭海鮮、冷飲型紅酒、偏歐洲自然派風格",
+          "cluster_style":"屬於個性派的族群，喜愛「高酸+礦物感+自然發酵風格+不追求甜潤」"
+  },
+    "3": {"name": "甜潤保存型（Sweet & Long-Life Style）",
+          "wine_style": "商業甜酒、聚餐用酒、不走自然派路線",
+          "cluster_style":"喜愛「甜型紅酒+商業穩定型+適合出口與長期保存」的族群"
+  }
+}
+
+

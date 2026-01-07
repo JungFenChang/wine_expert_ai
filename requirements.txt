@@ -1,0 +1,32 @@
+# --- Frontend & Interface ---
+chainlit==2.9.4
+python-dotenv==1.2.1
+Requests==2.32.5
+
+# --- Backend API Framework ---
+Django==6.0
+djangorestframework==3.16.1
+
+# --- AI & LLM Framework ---
+langchain_core==1.2.5
+langchain_community==0.4.1
+openai==2.14.0
+ollama==0.6.1
+
+# --- Vector DB & Embeddings (RAG) ---
+faiss-cpu
+sentence-transformers
+
+# --- Machine Learning & Data ---
+numpy==2.4.0
+pandas==2.3.3
+scikit_learn==1.8.0
+joblib==1.5.1
+
+
+
+
+
+
+
+
