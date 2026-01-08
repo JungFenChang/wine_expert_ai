@@ -1,4 +1,4 @@
-# 🍷 Wine_Caller
+# 🍷 Wine_Expert
 ## _This is an integrated AI project that combines large language models (LLMs), retrieval-augmented generation (RAG), and traditional machine learning (ML) techniques to provide professional services for wine quality prediction, flavor classification and knowledge querying._
 ---
 ## 🌟 Core Features of the Project
@@ -17,7 +17,7 @@
   <li><b>Feature Description：</b> If no analysis feature or Q&A mode is selected, the system defaults to general-purpose chat.</li>
   <li><b>Technical Highlights：</b> The system flexibly switches modes, understands user intent, and ensures seamless Q&A without interruption.</li>
 </ul>
-<img src="./assets/0_general_chat.gif" alt="Quality Prediction Demo" width="100%">
+<img src="./assets/0_general_chat.gif" alt="general_chat" width="100%">
 
 
 <h3>1️⃣ Chemical Quality Analysis of Wine (XAI)</h3>
@@ -26,7 +26,7 @@
   <li><b>Feature Description：</b> Predicts the quality level (high/low) from the chemical features of wine and provides transparent explanations of the model’s decisions.</li>
   <li><b>Technical Highlights：</b> By combining the decision logic of a Decision Tree with SHAP contribution analysis as part of the prompt design, the LLM converts complex numerical explanations into clear and persuasive analytical reports, achieving practical Explainable AI (XAI).</li>
 </ul>
-<img src="./assets/1_quality.gif" alt="Quality Demo" width="100%">
+<img src="./assets/1_quality.gif" alt="quality" width="100%">
    
 
 <h3>2️⃣ Chemical Flavor Analysis of Wine (K-Means)</h3>
@@ -35,7 +35,7 @@
   <li><b>Feature Description：</b> Automatically identifies the flavor categories associated with wine chemical features, and—through prompt design—enables the LLM to provide precise flavor analysis explanations.</li>
   <li><b>Technical Highlights：</b> K-Means is used for unsupervised clustering, and the LLM is guided to reference a predefined domain knowledge base to generate accurate flavor evaluations for each cluster.</li>
 </ul>
-<img src="./assets/2_flavor.gif" alt="Quality Prediction Demo" width="100%">
+<img src="./assets/2_flavor.gif" alt="lavor" width="100%">
 
 <h3>3️⃣ Expert Q&A (RAG)</h3>
 <ul>
@@ -43,7 +43,7 @@
   <li><b>Feature Description：</b> Integrates retrieval-augmented generation (RAG), enabling the model to read local professional documents and reducing hallucination issues.</li>
   <li><b>Technical Highlights：</b> Using a FAISS vector database for semantic retrieval, the model can deliver accurate, evidence-based answers from external knowledge without additional training.</li>
 </ul>
-<img src="./assets/3_rag.gif" alt="Quality Prediction Demo" width="100%">
+<img src="./assets/3_rag.gif" alt="rag" width="100%">
 
 
 <h3>4️⃣ Local Expert Q&A (LoRA)</h3>
@@ -53,7 +53,7 @@
   <li><b>Technical Highlights：</b> By adopting LoRA lightweight fine-tuning, the model significantly improves style fidelity in the wine-review domain, even under limited resources.</li>
   <li><b>Deployment Challenges🔺：</b> The model shows strong FP16 performance during development, but inference quality drops after conversion to GGUF for local deployment. We are examining precision alignment issues in the LoRA merge stage to further improve deployment performance.</li>
 </ul>
-<img src="./assets/4_finetune.gif" alt="Quality Prediction Demo" width="100%">
+<img src="./assets/4_finetune.gif" alt="finetune" width="100%">
 
 ---
 ## 📊 Data Flow Diagram
@@ -172,7 +172,7 @@ The platform requires two separate terminal instances to run simultaneously.
     conda activate llm_env
     python manage.py runserver
     ```
-    <img src="./assets/CMD_A.gif" alt="Quality Demo" width="100%">
+    <img src="./assets/terminal_a.gif" alt="terminal_a" width="100%">
 
 - **Terminal B**<br>- Start the AI expert chat interface (Chainlit)<br>- Handles LLM conversation, RAG retrieval, and frontend display<br>*Note: We specify `--port 8080` to avoid conflict with the Django backend (defaulting to 8000).*
 
@@ -180,7 +180,7 @@ The platform requires two separate terminal instances to run simultaneously.
     conda activate llm_env
     chainlit run app.py -w --port 8080
     ```
-    <img src="./assets/CMD_B.gif" alt="Quality Demo" width="100%">
+    <img src="./assets/terminal_b.gif" alt="terminal_b" width="100%">
 ---
 
 
