@@ -1,4 +1,4 @@
-# 🍷 Wine_Expert
+# 🍷 Wine Expert
 ## _This is an integrated AI project that combines large language models (LLMs), retrieval-augmented generation (RAG), and traditional machine learning (ML) techniques to provide professional services for wine quality prediction, flavor classification and knowledge querying._
 ---
 ## 🌟 Core Features of the Project
