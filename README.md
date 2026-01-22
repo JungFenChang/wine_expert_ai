@@ -184,10 +184,10 @@ The platform requires two separate terminal instances to run simultaneously.
 ---
 ## 📊 Data Source
 The dataset used in the researches as follow:
-https://www.kaggle.com/datasets/zynicide/wine-reviews
-https://cparty.com.tw/
-https://sraml.com/wine-terms/
-https://www.ec-ff.com/
-https://www.eurocave.com.tw/
+- https://www.kaggle.com/datasets/zynicide/wine-reviews
+- https://cparty.com.tw/
+- https://sraml.com/wine-terms/
+- https://www.ec-ff.com/
+- https://www.eurocave.com.tw/
 
 
